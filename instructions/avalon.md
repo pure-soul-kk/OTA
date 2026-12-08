@@ -22,8 +22,7 @@
 ### Prerequisites:
 - Device must be running OxygenOS version 16.0.5.1302 or higher,
 - Bootloader Unlock [Guide](https://wiki.lineageos.org/devices/avalon/install/#unlocking-the-bootloader)
-- Flash the current build again using local install to ensure both slots have the same firmware. (Failing to do so will get you bricked)
-
+- Flash the current build again using local install to ensure both slots have the same firmware. (Failing to do so can get you bricked)
 ---
 
 ## # Clean flash:
